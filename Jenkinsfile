@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "127.0.0.1:5000"
+        REGISTRY = "localhost:50000"
         IMAGE_NAME = "abh-app"
 
         DOCKER_CMD = "C:/Users/Chandana/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe"
